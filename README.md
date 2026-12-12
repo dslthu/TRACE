@@ -4,7 +4,7 @@ Official repository for the **AAAI 2027** paper:
 
 > **TRACE: A Paired Estimand for Static-to-Loop Context Effects in Tool-Using Code Agents**  
 > Songlin Du  
-> Shenzhen International Graduate School, Tsinghua University (`dsl24@mails.tsinghua.edu.cn`)
+> Tsinghua University
 
 ## Contents
 
